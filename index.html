@@ -410,15 +410,21 @@ em{font-style:italic;color:var(--gold)}
         <h2>Walk inside a <em>live 3D sample flat</em> right now.</h2>
         <p>Tap below to launch our real-time WebGL engine. Explore rooms, move the sun from morning to dusk, and view unit specs all inside your browser.</p>
       </div>
-      <div class="demo-stage" style="background:url('baloconysm.png') center/cover no-repeat">
-        <div class="demo-overlay" id="demoOverlay" style="background:radial-gradient(circle at 50% 40%,rgba(9,11,16,.58),rgba(7,9,14,.92) 72%)">
+      <div class="demo-stage" id="demoStage" style="background:url('baloconysm.png') center/cover no-repeat">
+        <div class="demo-overlay" id="demoOverlay" style="background:radial-gradient(circle at 50% 40%,rgba(9,11,16,.58),rgba(7,9,14,.94) 75%)">
           <span class="eyebrow" style="margin-bottom:.6rem">Live Engine · app.sandmotion.in</span>
-          <h3>Walk Inside Our Live 3D Sample Flat</h3>
-          <p>Opens fullscreen in 2 seconds on iPhone, Android, tablets, and desktop. No app download or login required.</p>
+          <h3>Tap to Launch Interactive 3D Tour</h3>
+          <p>Works smoothly on iPhone, Android, tablets, and desktop. No download or sign-up required to preview.</p>
           <div style="display:flex;gap:.85rem;flex-wrap:wrap;justify-content:center">
-            <a href="https://app.sandmotion.in/" target="_blank" rel="noopener" class="btn btn-gold" data-track="demo_fullscreen">Launch Live 3D Demo ↗</a>
-            <a href="#pricing" class="btn btn-outline" data-track="demo_to_pricing">Start ₹14,999 / $249 Pilot</a>
+            <button type="button" class="btn btn-gold" id="launchEmbedBtn" data-track="embed_launch">Launch Interactive Demo</button>
+            <button type="button" class="btn btn-outline" id="openFullscreenBtn" data-track="demo_fullscreen">Open Fullscreen ↗</button>
           </div>
+        </div>
+        <iframe id="demoFrame" class="demo-frame" title="Sandmotion Interactive 3D Virtual Tour Live Demo" allow="fullscreen; xr-spatial-tracking"></iframe>
+        <div id="demoBar" style="display:none;position:absolute;top:.85rem;right:.85rem;z-index:5;gap:.5rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-gold btn-sm" id="stageFsBtn">Fullscreen</button>
+          <a href="https://app.sandmotion.in/" target="_blank" rel="noopener" class="btn btn-outline btn-sm">New Tab ↗</a>
+          <button type="button" class="btn btn-outline btn-sm" id="closeDemoBtn">✕</button>
         </div>
       </div>
       <div class="demo-pills">
@@ -965,6 +971,40 @@ window.SM_PAYMENTS = {
       } else { send('', ''); }
     });
   }
+
+  (function(){
+    var stage = d.getElementById('demoStage');
+    var frame = d.getElementById('demoFrame');
+    var ov = d.getElementById('demoOverlay');
+    var bar = d.getElementById('demoBar');
+    var launchBtn = d.getElementById('launchEmbedBtn');
+    var fsBtn = d.getElementById('openFullscreenBtn');
+    var stageFsBtn = d.getElementById('stageFsBtn');
+    var closeBtn = d.getElementById('closeDemoBtn');
+
+    function requestFs(el){
+      if(!el) return;
+      var fn = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+      if(fn){ try{ fn.call(el); }catch(e){} }
+    }
+
+    function openTour(goFullscreen){
+      if(frame && !frame.src) frame.src = 'https://app.sandmotion.in/';
+      if(ov) ov.classList.add('hidden');
+      if(bar) bar.style.display = 'flex';
+      if(goFullscreen) requestFs(stage);
+      smTrack(goFullscreen ? 'demo_fullscreen_open' : 'demo_inline_launch', {page_path: location.pathname});
+    }
+
+    if(launchBtn) launchBtn.addEventListener('click', function(){ openTour(false); });
+    if(fsBtn) fsBtn.addEventListener('click', function(){ openTour(true); });
+    if(stageFsBtn) stageFsBtn.addEventListener('click', function(){ requestFs(stage); });
+    if(closeBtn) closeBtn.addEventListener('click', function(){
+      if(document.fullscreenElement && document.exitFullscreen){ try{ document.exitFullscreen(); }catch(e){} }
+      if(bar) bar.style.display = 'none';
+      if(ov) ov.classList.remove('hidden');
+    });
+  })();
 })();</script>
 
 <script type="module">
