@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy &amp; CAD Confidentiality (NDA) | Sandmotion</title>
+  <meta name="description" content="Sandmotion privacy policy and strict CAD, DWG, and floor plan confidentiality guarantee for real estate developers and architects worldwide.">
+  <link rel="canonical" href="https://sandmotion.in/privacy.html">
+  <meta name="theme-color" content="#090B10">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#090B10;--bg-alt:#0E1118;--card:#141822;--card-h:#191E2B;
+  --line:rgba(255,255,255,.10);--line-gold:rgba(201,169,110,.35);
+  --fg:#F5F4F0;--body:#D4D2CC;--mute:#9A9892;--faint:#72706B;
+  --gold:#C9A96E;--gold-h:#DEC084;--gold-dim:rgba(201,169,110,.14);
+  --ok:#5EC271;--err:#E57373;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px;font-size:16px}
+body{background:var(--bg);color:var(--body);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+button,input,select{font-family:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--gold);color:#090B10;padding:.75rem 1.2rem;z-index:1000;font-weight:600}
+.skip-link:focus{left:0}
+.wrap{width:min(1160px,100% - 2.5rem);margin:0 auto}
+h1,h2,h3{font-family:var(--serif);color:var(--fg);font-weight:600;line-height:1.08;letter-spacing:-.01em}
+em{font-style:italic;color:var(--gold)}
+
+/* ---------- Unified Sticky Navigation Bar ---------- */
+.site-nav{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;padding:0 max(1.25rem,calc((100% - 1160px)/2));display:flex;align-items:center;justify-content:space-between;background:rgba(9,11,16,.86);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line);transition:background .25s,border-color .25s}
+.site-nav.scrolled{background:rgba(9,11,16,.96);border-bottom-color:rgba(201,169,110,.22)}
+.logo{font-family:var(--serif);font-size:1.65rem;font-weight:600;letter-spacing:.04em;color:var(--fg);white-space:nowrap}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:1.8rem}
+.nav-link{font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--body);padding:.4rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;white-space:nowrap}
+.nav-link:hover{color:var(--gold)}
+.nav-link.current{color:var(--gold);border-bottom-color:var(--gold)}
+.nav-cta{background:var(--gold);color:#090B10;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.65rem 1.25rem;border-radius:6px;transition:background .2s,transform .2s;white-space:nowrap}
+.nav-cta:hover{background:var(--gold-h);transform:translateY(-1px)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;width:42px;height:42px;position:relative;z-index:120}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--fg);margin:5px auto;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+  .site-nav{height:64px;padding:0 1.25rem}
+  .logo{font-size:1.45rem;position:relative;z-index:120}
+  .nav-toggle{display:block}
+  .nav-links{position:fixed;inset:0;background:rgba(9,11,16,.98);flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;z-index:110}
+  .nav-links.open{opacity:1;visibility:visible}
+  .nav-link{font-size:1.05rem}
+  .nav-cta{font-size:.9rem;padding:.9rem 1.8rem}
+}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.85rem 1.6rem;border-radius:8px;font-size:.92rem;font-weight:600;cursor:pointer;border:1.5px solid transparent;transition:all .2s ease;text-align:center}
+.btn-gold{background:var(--gold);color:#090B10;box-shadow:0 8px 28px rgba(201,169,110,.22)}
+.btn-gold:hover{background:var(--gold-h);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--fg);border-color:rgba(255,255,255,.26)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-dim)}
+.btn-sm{min-height:38px;padding:.45rem 1rem;font-size:.8rem}
+
+/* ---------- Sections ---------- */
+.sec{padding:5.5rem 0;border-top:1px solid var(--line)}
+.sec.alt{background:var(--bg-alt)}
+.sec-head{max-width:720px;margin:0 auto 3rem;text-align:center}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem}
+.sec-head h2{font-size:clamp(2rem,4.5vw,3.3rem);margin-bottom:.85rem}
+.sec-head p{color:var(--mute);font-size:1.02rem;max-width:56ch;margin:0 auto}
+
+/* ---------- Trust Bar ---------- */
+.trust-bar{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.25rem 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.trust-item{font-size:.86rem;color:var(--body);display:flex;align-items:center;justify-content:center;gap:.5rem}
+.trust-item b{color:var(--fg);font-weight:600}
+.trust-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0}
+@media(max-width:820px){.trust-grid{grid-template-columns:1fr 1fr;gap:.85rem;text-align:left}.trust-item{justify-content:flex-start;font-size:.82rem}}
+
+/* ---------- Comparison Table (Fast Decision) ---------- */
+.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.cmp-table{width:100%;border-collapse:collapse;min-width:580px;font-size:.94rem}
+.cmp-table th,.cmp-table td{padding:1.1rem 1.25rem;text-align:left;border-bottom:1px solid var(--line)}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-table th{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);background:rgba(255,255,255,.02)}
+.cmp-table th.hi,.cmp-table td.hi{background:rgba(201,169,110,.07);color:var(--fg);font-weight:500}
+.cmp-table th.hi{color:var(--gold);font-weight:600}
+.bad{color:#E57373;margin-right:.4rem}.good{color:#5EC271;margin-right:.4rem;font-weight:700}
+
+/* ---------- Cards & Steps ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.85rem 1.6rem;transition:border-color .25s,transform .25s}
+.card:hover{border-color:var(--line-gold);transform:translateY(-3px)}
+.card-num{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;color:var(--gold);margin-bottom:.7rem;display:block}
+.card h3{font-family:var(--sans);font-size:1.12rem;font-weight:600;margin-bottom:.5rem;color:var(--fg)}
+.card p{font-size:.92rem;color:var(--mute);line-height:1.6}
+@media(max-width:920px){.grid-3,.grid-4{grid-template-columns:1fr}}
+
+/* ---------- Embed Box with Copy Button ---------- */
+.embed-box{background:var(--card);border:1px solid var(--line-gold);border-radius:16px;padding:2.2rem;display:grid;grid-template-columns:1.05fr 1fr;gap:2.2rem;align-items:center}
+.embed-box h3{font-size:clamp(1.7rem,3.2vw,2.4rem);margin-bottom:.75rem}
+.embed-box p{color:var(--mute);font-size:.95rem;margin-bottom:1.1rem}
+.code-wrap{background:#07080C;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.code-top{display:flex;justify-content:space-between;align-items:center;padding:.65rem 1rem;background:rgba(255,255,255,.03);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.74rem;color:var(--mute)}
+.copy-btn{background:var(--gold-dim);color:var(--gold);border:1px solid var(--line-gold);border-radius:5px;padding:.3rem .75rem;font-size:.74rem;font-weight:600;cursor:pointer;transition:all .2s}
+.copy-btn:hover{background:var(--gold);color:#090B10}
+.code-pre{padding:1.1rem 1.2rem;font-family:var(--mono);font-size:.78rem;line-height:1.65;color:#D4D2CC;overflow-x:auto}
+.code-pre .kw{color:var(--gold)}.code-pre .str{color:#8EC4A7}
+@media(max-width:860px){.embed-box{grid-template-columns:1fr;padding:1.6rem}}
+
+/* ---------- Pricing ---------- */
+.curr-wrap{display:flex;justify-content:center;margin-bottom:2.2rem}
+.curr-toggle{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:.25rem;padding:.3rem;border:1px solid var(--line-gold);border-radius:10px;background:var(--card)}
+.curr-btn{background:none;border:0;color:var(--mute);font-family:var(--mono);font-size:.76rem;font-weight:500;padding:.48rem .95rem;border-radius:7px;cursor:pointer;transition:all .2s}
+.curr-btn.active{background:var(--gold);color:#090B10;font-weight:600}
+.p-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:2rem 1.7rem;display:flex;flex-direction:column;position:relative}
+.p-card.featured{border-color:var(--gold);background:linear-gradient(180deg,rgba(201,169,110,.08),var(--card) 45%);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.p-badge{position:absolute;top:-12px;left:1.7rem;background:var(--gold);color:#090B10;font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .7rem;border-radius:4px}
+.p-tier{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem}
+.p-card h3{font-size:1.65rem;margin-bottom:.35rem}
+.p-price{font-family:var(--serif);font-size:2.55rem;color:var(--fg);line-height:1.1;margin:.6rem 0 .25rem}
+/* Dual India + International Pricing Display */
+.p-dual{display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin:.65rem 0 .25rem}
+.p-dual .p-main{font-family:var(--serif);font-size:2.35rem;color:var(--fg);line-height:1.05}
+.p-dual .p-sep{color:var(--faint);font-size:1.1rem}
+.p-dual .p-intl{font-family:var(--mono);font-size:.95rem;color:var(--gold);background:var(--gold-dim);border:1px solid var(--line-gold);padding:.22rem .55rem;border-radius:6px;white-space:nowrap}
+.p-region-row{display:flex;gap:.5rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:.5rem}
+
+.p-note{font-size:.84rem;color:var(--mute);margin-bottom:1.3rem;min-height:2.5em}
+.p-list{list-style:none;display:flex;flex-direction:column;gap:.65rem;margin-bottom:1.7rem;flex:1}
+.p-list li{font-size:.89rem;color:var(--body);padding-left:1.3rem;position:relative}
+.p-list li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.p-card .btn{width:100%}
+
+/* ---------- Fast Single-Screen Form ---------- */
+.form-box{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--line-gold);border-radius:16px;padding:2.2rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg{margin-bottom:1.1rem}
+.fg label{display:block;font-size:.8rem;font-weight:500;color:var(--fg);margin-bottom:.4rem}
+.fg input,.fg select{width:100%;min-height:46px;padding:.75rem .95rem;background:#090B10;border:1px solid rgba(255,255,255,.16);border-radius:8px;color:var(--fg);font-size:.95rem;transition:border-color .2s}
+.fg input:focus,.fg select:focus{outline:none;border-color:var(--gold)}
+.fg input[type="file"]{padding:.6rem .8rem;font-size:.86rem;color:var(--mute)}
+.iti{width:100%}.iti__country-list{color:#000}
+.field-err{display:none;color:var(--err);font-size:.78rem;margin-top:.3rem}
+.fg.invalid input,.fg.invalid select{border-color:var(--err)}
+.fg.invalid .field-err{display:block}
+.hint{font-size:.76rem;color:var(--mute);margin-top:.35rem;display:block}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-status{display:none;margin-top:1rem;padding:.85rem 1rem;border-radius:8px;font-size:.88rem}
+.form-status.show{display:block}
+.form-status.ok{background:rgba(94,194,113,.12);border:1px solid rgba(94,194,113,.4);color:#BFE5C5}
+.form-status.err{background:rgba(229,115,115,.12);border:1px solid rgba(229,115,115,.4);color:#F5C6C6}
+.form-success{display:none;text-align:center;padding:1.5rem .5rem}
+.form-success h3{font-size:1.8rem;margin:.75rem 0 .5rem}
+.form-success p{color:var(--mute);font-size:.95rem}
+@media(max-width:640px){.form-row{grid-template-columns:1fr}.form-box{padding:1.5rem}}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:none;border:0;color:var(--fg);font-size:1.02rem;font-weight:600;text-align:left;padding:1.25rem 0;cursor:pointer}
+.faq-q span.plus{color:var(--gold);font-size:1.3rem;transition:transform .25s}
+.faq-item.open .faq-q span.plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s var(--ease)}
+.faq-a p{color:var(--mute);font-size:.94rem;padding-bottom:1.25rem;line-height:1.65}
+
+/* ---------- Modal ---------- */
+.modal{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:1rem;cursor:zoom-out}
+.modal.open{display:flex}
+.modal img{max-width:92vw;max-height:88vh;border-radius:12px}
+.modal-close{position:absolute;top:1rem;right:1.4rem;background:none;border:0;color:#fff;font-size:2.2rem;cursor:pointer}
+
+/* ---------- Footer & Mobile Sticky Bar ---------- */
+.site-footer{padding:3.2rem 0 4rem;border-top:1px solid var(--line);background:#07080C;font-size:.84rem;color:var(--mute)}
+.foot-flex{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem 2rem}
+.foot-links{display:flex;flex-wrap:wrap;gap:1rem 1.6rem}
+.foot-links a:hover{color:var(--gold)}
+.wa-float{position:fixed;right:1.25rem;bottom:1.25rem;z-index:90;width:52px;height:52px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.5);transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:24px;height:24px;fill:#090B10}
+.mob-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:95;background:rgba(9,11,16,.96);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line-gold);padding:.6rem .9rem;gap:.6rem}
+.mob-bar a{flex:1;min-height:42px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:600}
+.mob-bar .m-demo{border:1px solid rgba(255,255,255,.25);color:var(--fg)}
+.mob-bar .m-pilot{background:var(--gold);color:#090B10}
+@media(max-width:768px){
+  body{padding-bottom:68px}
+  .sec{padding:4rem 0}
+  .mob-bar{display:flex}
+  .wa-float{bottom:4.6rem;right:1rem;width:46px;height:46px}
+}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+    .legal{max-width:760px;margin:0 auto;padding:7.5rem 0 5rem}
+    .legal h1{font-size:clamp(2.2rem,5vw,3.3rem);margin-bottom:.6rem}
+    .legal .meta{color:var(--mute);font-size:.86rem;margin-bottom:2.4rem}
+    .legal h2{font-size:1.65rem;margin:2rem 0 .6rem}
+    .legal p{margin-bottom:1rem;color:var(--body)}
+    .legal a{color:var(--gold)}
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+<nav class="site-nav" aria-label="Main">
+  <a href="index.html" class="logo">Sand<span>motion</span></a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html" class="nav-link">Real Estate</a>
+    <a href="studio.html" class="nav-link">3D Studio</a>
+    <a href="https://app.sandmotion.in/" class="nav-link" target="_blank" rel="noopener" data-track="nav_demo">Live Demo</a>
+    <a href="index.html#pricing" class="nav-link">Pricing</a>
+    <a href="blog/index.html" class="nav-link">Blog</a>
+    <a href="index.html#faq" class="nav-link">FAQ</a>
+    <a href="index.html#pricing" class="nav-cta" data-track="nav_cta">Start Pilot · ₹14,999 / $249</a>
+  </div>
+</nav>
+</header>
+<main id="main" class="wrap legal">
+  <h1>Privacy Policy &amp; CAD Confidentiality</h1>
+  <p class="meta">Effective Date: January 1, 2026 · Sandmotion · Serving Clients Worldwide</p>
+  <h2>1. Strict CAD &amp; Floor Plan Confidentiality</h2>
+  <p>Every DWG, DXF, Revit, PDF, or image floor plan shared with Sandmotion is used solely to scope and engineer your interactive 3D walkthrough. We never sell, share, or reuse client architectural drawings with third parties. Mutual NDAs are available on request before file transfer.</p>
+  <h2>2. Contact &amp; Project Information</h2>
+  <p>When you submit a form on sandmotion.in, we collect your name, phone/WhatsApp number, and project details strictly to respond to your inquiry, deliver your pilot or quote, and coordinate onboarding.</p>
+  <h2>3. Hosted Embed Security</h2>
+  <p>Paid client walkthroughs hosted on app.sandmotion.in can be domain-locked to your project website and protected from unauthorized third-party embedding.</p>
+  <h2>4. Data Deletion &amp; Contact</h2>
+  <p>You may request permanent deletion of your uploaded floor plans or contact records at any time by emailing <a href="mailto:hello@sandmotion.in">hello@sandmotion.in</a> or messaging <a href="https://wa.me/918208072906">+91 82080 72906</a>.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-flex">
+    <div>
+      <a href="index.html" class="logo" style="font-size:1.35rem">Sand<span>motion</span></a>
+      <p style="margin-top:.35rem;font-size:.82rem">Interactive 3D Virtual Tours &amp; Digital Sample Flats · Serving Real Estate Worldwide</p>
+    </div>
+    <div class="foot-links">
+      <a href="index.html">Real Estate</a>
+      <a href="studio.html">3D Studio</a>
+      <a href="https://app.sandmotion.in/" target="_blank" rel="noopener">Live Demo</a>
+      <a href="blog/">Blog</a>
+      <a href="privacy.html">Privacy &amp; NDA</a>
+      <a href="mailto:hello@sandmotion.in">hello@sandmotion.in</a>
+      <a href="https://wa.me/918208072906" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918208072906?text=Hi%20Sandmotion%2C%20I%27d%20like%20to%20start%20a%203D%20virtual%20tour%20pilot%20for%20my%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.42A11.8 11.8 0 0 0 12.05 0zm5.42 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+</a>
+
+<div class="mob-bar" aria-label="Quick actions">
+  <a href="https://app.sandmotion.in/" target="_blank" rel="noopener" class="m-demo" data-track="mob_demo">Try Live Demo</a>
+  <a href="#pricing" class="m-pilot" data-track="mob_pilot">Start Pilot · ₹14,999 / $249</a>
+</div>
+<script>/* ==========================================================================
+   INSTANT ONLINE PAYMENT CONFIG (Optional):
+   Paste your Stripe (USD/EUR/GBP/AED) and Razorpay (INR) payment links below.
+   Leave empty to route buyers through the fast inquiry/order form first.
+   ========================================================================== */
+window.SM_PAYMENTS = {
+  usd: '', // Stripe USD ($249)
+  eur: '', // Stripe EUR (€229)
+  gbp: '', // Stripe GBP (£199)
+  aed: '', // Stripe AED (915)
+  inr: ''  // Razorpay INR (₹14,999)
+};
+
+(function () {
+  'use strict';
+  var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbye9px5G-NIw9YmoVfpbqCZrCPA5Em_TdK859a8rswl3wrgQpZLnECo1PjLeF6kqRYG/exec';
+  var MAX_FILE = 25 * 1024 * 1024;
+  var ALLOWED_EXT = ['pdf', 'jpg', 'jpeg', 'png', 'dwg', 'dxf', 'rvt', 'skp'];
+  var d = document;
+
+  window.smTrack = function (name, params) {
+    try { if (window.gtag) window.gtag('event', name, params || {}); } catch (e) {}
+  };
+
+  try {
+    var q = new URLSearchParams(location.search), keep = {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid'].forEach(function (k) {
+      if (q.get(k)) keep[k] = q.get(k);
+    });
+    if (Object.keys(keep).length) sessionStorage.setItem('sm_utm', JSON.stringify(keep));
+  } catch (e) {}
+  function getUtm() { try { return JSON.parse(sessionStorage.getItem('sm_utm') || '{}'); } catch (e) { return {}; } }
+
+  var nav = d.querySelector('.site-nav');
+  if (nav) {
+    var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 20); };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    var toggle = nav.querySelector('.nav-toggle'), links = d.getElementById('navLinks');
+    var setMenu = function (open) {
+      links.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      d.body.style.overflow = open ? 'hidden' : '';
+    };
+    if (toggle && links) {
+      toggle.addEventListener('click', function () { setMenu(!links.classList.contains('open')); });
+      links.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+      d.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+    }
+  }
+
+  d.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-track], a[href*="wa.me"]');
+    if (!el) return;
+    smTrack(el.getAttribute('data-track') || 'whatsapp_click', {
+      label: el.getAttribute('data-label') || (el.textContent || '').trim().slice(0, 60),
+      page_path: location.pathname
+    });
+  });
+
+  var copyBtn = d.getElementById('copyEmbedBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var code = '<iframe src="https://app.sandmotion.in/your-project?embed=1" width="100%" height="650" style="border:0;border-radius:12px;" allowfullscreen loading="lazy"></iframe>';
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(code).then(function () {
+          copyBtn.textContent = 'Copied!';
+          setTimeout(function () { copyBtn.textContent = 'Copy Code'; }, 2000);
+        });
+      }
+    });
+  }
+
+  var activeCurrency = 'usd';
+  var payLabels = { usd:'Pay $249 & Start Pilot', eur:'Pay €229 & Start Pilot', gbp:'Pay £199 & Start Pilot', aed:'Pay AED 915 & Start Pilot', inr:'Pay ₹14,999 & Start Pilot' };
+  function syncPayBtn() {
+    var btn = d.getElementById('pilotPayBtn');
+    if (!btn) return;
+    var url = (window.SM_PAYMENTS && window.SM_PAYMENTS[activeCurrency]) || '';
+    if (url) {
+      btn.href = url; btn.target = '_blank'; btn.rel = 'noopener';
+      btn.textContent = payLabels[activeCurrency] || 'Pay & Start Pilot';
+    } else {
+      btn.href = '#order-form'; btn.removeAttribute('target');
+      btn.textContent = 'Start 72-Hour Pilot';
+    }
+  }
+  syncPayBtn();
+
+  d.querySelectorAll('.curr-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeCurrency = btn.getAttribute('data-curr');
+      d.querySelectorAll('.curr-btn').forEach(function (b) { b.classList.toggle('active', b === btn); });
+      d.querySelectorAll('.p-price').forEach(function (el) { el.textContent = el.getAttribute('data-' + activeCurrency); });
+      syncPayBtn();
+    });
+  });
+
+  d.querySelectorAll('.pick-tier').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var sel = d.getElementById('packageTier'), tier = btn.getAttribute('data-tier');
+      if (sel && tier) sel.value = tier;
+    });
+  });
+
+  var launchBtn = d.getElementById('launchEmbedBtn');
+  if (launchBtn) {
+    launchBtn.addEventListener('click', function () {
+      var frame = d.getElementById('demoFrame');
+      if (frame && !frame.src) frame.src = 'https://app.sandmotion.in/';
+      var ov = d.getElementById('demoOverlay');
+      if (ov) ov.classList.add('hidden');
+    });
+  }
+
+  var modal = d.getElementById('imgModal'), modalImg = d.getElementById('modalImg');
+  if (modal && modalImg) {
+    var closeModal = function () { modal.classList.remove('open'); };
+    d.querySelectorAll('[data-modal]').forEach(function (b) {
+      b.addEventListener('click', function () { modalImg.src = b.getAttribute('data-modal'); modal.classList.add('open'); });
+    });
+    modal.addEventListener('click', closeModal);
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+  }
+
+  d.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q'), a = item.querySelector('.faq-a');
+    if (!q || !a) return;
+    q.addEventListener('click', function () {
+      var open = item.classList.contains('open');
+      d.querySelectorAll('.faq-item.open').forEach(function (o) {
+        if (o !== item) { o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight = null; o.querySelector('.faq-q').setAttribute('aria-expanded', 'false'); }
+      });
+      item.classList.toggle('open', !open);
+      q.setAttribute('aria-expanded', !open ? 'true' : 'false');
+      a.style.maxHeight = !open ? a.scrollHeight + 'px' : null;
+    });
+  });
+
+  var form = d.getElementById('leadForm');
+  if (form) {
+    var phoneInput = d.getElementById('phone'), iti = null;
+    if (window.intlTelInput && phoneInput) {
+      iti = window.intlTelInput(phoneInput, {
+        initialCountry: 'auto',
+        geoIpLookup: function (cb) {
+          fetch('https://ipapi.co/json').then(function (r) { return r.json(); })
+            .then(function (j) { cb(j.country_code || 'us'); }).catch(function () { cb('us'); });
+        },
+        preferredCountries: ['us', 'gb', 'ae', 'ca', 'au', 'in'],
+        utilsScript: 'https://cdn.jsdelivr.net/npm/intl-tel-input@23.8.0/build/js/utils.js'
+      });
+    }
+    var statusEl = d.getElementById('formStatus');
+    function setStatus(type, msg) {
+      if (!statusEl) return;
+      statusEl.className = 'form-status show ' + type;
+      statusEl.textContent = msg;
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var hp = d.getElementById('website');
+      if (hp && hp.value) { form.style.display = 'none'; d.getElementById('formSuccess').style.display = 'block'; return; }
+
+      var nameEl = d.getElementById('fullName'), projEl = d.getElementById('projectName'), tierEl = d.getElementById('packageTier'), fileEl = d.getElementById('floorPlan');
+      var nameOk = nameEl.value.trim().length > 0;
+      var phoneOk = iti && iti.isValidNumber() !== null ? !!iti.isValidNumber() : /^\+?\d[\d\s-]{7,}$/.test(phoneInput.value.trim());
+      var projOk = projEl.value.trim().length > 0;
+
+      nameEl.closest('.fg').classList.toggle('invalid', !nameOk);
+      phoneInput.closest('.fg').classList.toggle('invalid', !phoneOk);
+      projEl.closest('.fg').classList.toggle('invalid', !projOk);
+
+      var fileErr = null;
+      if (fileEl && fileEl.files && fileEl.files[0]) {
+        var f = fileEl.files[0], ext = (f.name.split('.').pop() || '').toLowerCase();
+        if (f.size > MAX_FILE) fileErr = 'File exceeds 25 MB. Please share via WhatsApp instead.';
+        else if (ALLOWED_EXT.indexOf(ext) === -1) fileErr = 'Accepted formats: DWG, DXF, PDF, JPG, PNG.';
+      }
+      if (fileEl) {
+        fileEl.closest('.fg').classList.toggle('invalid', !!fileErr);
+        var fe = d.getElementById('fileErr'); if (fe) fe.textContent = fileErr || '';
+      }
+      if (!nameOk || !phoneOk || !projOk || fileErr) return;
+
+      var btn = d.getElementById('submitBtn');
+      btn.textContent = 'Sending...'; btn.disabled = true;
+
+      function send(fileData, fileName) {
+        var body = Object.assign({
+          form: form.getAttribute('data-form') || 'sandmotion_lead',
+          fullName: nameEl.value.trim(),
+          whatsapp: iti ? iti.getNumber() : phoneInput.value.trim(),
+          projectName: projEl.value.trim(),
+          packageTier: tierEl ? tierEl.value : 'Single-Unit Paid Pilot',
+          currency: activeCurrency.toUpperCase(),
+          file: fileData || '',
+          fileName: fileName || '',
+          source: location.pathname,
+          pageUrl: location.href,
+          referrer: document.referrer || '',
+          submittedAt: new Date().toISOString()
+        }, getUtm());
+        fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(body) })
+          .then(function () {
+            smTrack('generate_lead', { form: body.form, tier: body.packageTier });
+            form.style.display = 'none';
+            d.getElementById('formSuccess').style.display = 'block';
+          })
+          .catch(function () {
+            btn.textContent = 'Send My Project Request'; btn.disabled = false;
+            setStatus('err', 'Connection issue. Please message us directly on WhatsApp (+91 82080 72906) or email hello@sandmotion.in.');
+          });
+      }
+      var f0 = fileEl && fileEl.files && fileEl.files[0];
+      if (f0) {
+        var r = new FileReader();
+        r.onload = function () { send(r.result, f0.name); };
+        r.onerror = function () { send('', ''); };
+        r.readAsDataURL(f0);
+      } else { send('', ''); }
+    });
+  }
+})();</script>
+</body>
+</html>
